@@ -801,6 +801,33 @@ export default function App() {
         </div>
       )}
 
+      {/* Bottom Quote & Photo Card */}
+      <div
+        className="relative z-20 mt-6 flex w-full max-w-[780px] flex-col items-center gap-4 rounded-[20px] border border-white/10 bg-[#0d0d13]/82 p-4 shadow-2xl backdrop-blur-md sm:flex-row sm:gap-5 sm:p-5"
+        style={{
+          borderColor: `${effectiveColor}40`,
+        }}
+      >
+        <div className="w-full shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-black/40 sm:w-44">
+          <img
+            src="/assets/aistudio/virus_kaka_4d333970.jpg"
+            alt="Vaneksus Softinyo meme"
+            className="aspect-[3/4] w-full object-cover"
+          />
+        </div>
+        <div className="flex flex-1 flex-col items-center gap-2 text-center sm:items-start sm:text-left">
+          <p className="text-[20px] leading-snug tracking-wide text-white sm:text-[22px]">
+            «Ехх,я не крутий поцик но з ванексус софітінью я стану потужним окаком»
+          </p>
+          <span
+            className="text-sm tracking-wider"
+            style={{ color: effectiveColor }}
+          >
+            Vaneksus Softinyo
+          </span>
+        </div>
+      </div>
+
       {/* Right-Click (ПКМ) Module Settings Modal */}
       {settingsModule && (
         <ModuleSettingsModal
