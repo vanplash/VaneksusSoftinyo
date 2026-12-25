@@ -1,0 +1,6 @@
+{
+  "name": "Vaneksus Softinyo - Ultimate Gaming & Combat Suite",
+  "description": "Vaneksus Softinyo ultimate universal game overlay & combat suite featuring Killaura, Aimbot, ESP, Wallhack, Skin Changer, and Test Arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
